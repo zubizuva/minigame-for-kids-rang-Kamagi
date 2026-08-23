@@ -1,0 +1,6 @@
+{
+  "name": "랑이와 까막이의 동네 탐험대",
+  "description": "만 4세 유아를 위한 대집단 참여형 동화 연계 웹게임 (교사 진행용)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
